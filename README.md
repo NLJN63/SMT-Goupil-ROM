@@ -490,6 +490,45 @@ gauche.
 | `ISA32B_R2_G6_SX_MODIF_TYPE36.BIN` | 27C512 | 3000 | ISA32-B R2 modifié : 12 octets changés vers `E481h`-`E57Eh`, dans la table des disques durs, pour définir un type 36. La somme a été rééquilibrée. |
 | `G6ATON_ISA-B_R5.4.BIN` | 27C010 (128 Ko) | 1A00 | BIOS **ATON Systèmes `ISA-B R5.4`** du 23/04/96, dernière évolution de la lignée ISA-B, pour G6 486. Image de 128 Ko : BIOS vidéo `SVGA V5 ATON` en `0x00000` (24 Ko), vide de `0x08000` à `0x0FFFF`, BIOS système 64 Ko en `0x10000`. Ajoute la reconnaissance des i486DX2/DX4, l'option « Auto-LBA » pour les disques IDE de plus de 504 Mo et la copie du BIOS vidéo en mémoire shadow. Menus en anglais uniquement. Il faut une 27C010 et une carte qui présente la vidéo en `C0000h`. |
 
+### L'ATON ISA-B R5.4 sur d'autres machines
+
+| Machine | ATON possible ? | Raison |
+|---|---|---|
+| G5 S86, Golf XT (8086), G5 286, Golf 286, G40 (286) | non | l'ATON utilise des instructions 386 (registres 32 bits, `CR0`) |
+| G5 386, G5 386 DX, G50 | non | leurs BIOS ne programment pas le contrôleur SMT par les ports `24h`/`28h` (autre chipset) ; deux EPROM 27C256 entrelacées au lieu d'une puce de 128 Ko |
+| **G5 SX, Golf SX** | **non vérifié sur machine** | même contrôleur SMT, voir ci-dessous |
+| Golf 486 | oui en émulation | même contrôleur et même format de CMOS que la carte ISA32-B, voir le [Golf 486](#golf-486) |
+| G60 | non | carte EISA, qui a son propre BIOS ATON (EISA-A R3.9) |
+
+**Registres du contrôleur SMT** (ports `24h` index, `28h` donnée) relevés dans le code :
+
+| BIOS | Registres lus ou écrits |
+|---|---|
+| GLMON-SX V1R6 et V1R7 (Golf SX), G5MON-SXC V1R7 (G5 SX) | `00h`, `08h`, `09h`, `0Bh`, `0Dh` |
+| ISA32-A R2 | `08h`, `09h`, `0Bh`, `0Dh` |
+| ATON ISA-B R5.4 | `08h`, `0Bh`, `0Dh` |
+
+L'ATON n'utilise que des registres que les BIOS d'origine du G5 SX et du Golf SX programment
+déjà : `08h` pour la ligne A20, `0Bh` et `0Dh` (avec le port `25h`) pour la copie du BIOS en
+RAM shadow, par les mêmes séquences que l'ISA32-A et l'ISA32-B.
+
+**Essai en émulation** (QEMU 8.2.2 standard, réglages de la machine Golf SX : 4 Mo, disque IDE
+de 89 Mo, ROM adaptée comme celle de la machine G6 ATON) : l'ATON démarre, détecte le disque,
+met à jour la mémoire étendue (`<CMOS extended memory size updated>`, puis Échap), tente
+l'amorçage (`<Illegal boot sector !>` sur un disque vierge) et ouvre son setup (640 + 3072 Ko).
+L'ISA32-A R2 se comporte de même dans les mêmes conditions. QEMU n'émule ni le contrôleur
+SMT ni un 386SX (processeur affiché : i486DX4) et fournit une souris PS/2 que ces cartes
+n'ont pas.
+
+**Non vérifié :**
+
+- **EPROM** : l'ATON fait 128 Ko (27C010, 32 broches) et ne tient pas dans une 27C512, son BIOS
+  système occupant à lui seul 64 Ko. Le Golf SX utilise une 27C512 à 28 broches (support 11M) :
+  il faut un support à 32 broches avec la ligne A16 câblée, ou un adaptateur.
+- **Souris PS/2** : l'ATON en cherche une sur une carte à souris InPort.
+- **Vidéo** : l'ATON cherche le BIOS vidéo en `C0000h`.
+- Réglages propres à la carte SX, mémoire au-delà de 4 Mo, cache.
+
 ### Fonctions cachées des BIOS ISA SMT
 
 **Vitesse du processeur par `INT 15h`.** Fonction non documentée, présente dans tous les BIOS
