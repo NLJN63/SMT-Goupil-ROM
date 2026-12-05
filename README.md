@@ -142,7 +142,11 @@ V1R6B, RAZ-PWR6) et dans **aucune** R5 ni R7. La routine suivante teste le port 
 - **Lecteur de bande** : aucune des 55 images ne contient de code ni de texte de lecteur de
   bande (`tape`, `streamer`, `QIC`, `bande`), alors que le manuel technique du G5-286
   réserve le canal DMA 1 au streamer.
-- **Souris InPort** : aucun BIOS n'accède aux ports InPort (`23Ch`-`23Fh`). Voir le [G5](#carte-mère-du-g5--notice-schémas-et-notes-smt).
+- **Souris InPort** : aucun BIOS n'accède aux ports InPort (`23Ch`-`23Fh`).
+  Les BIOS à port PS/2 (G6 V1R1.4, ISA32-B donc G6 et Golf 486, G60 V1R3.1, ISA16-B R3.4)
+  affichent en revanche `Souris standard reconnue` quand ils détectent une souris PS/2, et
+  l'ATON ISA-B R5.4 `PS/2 Mouse:` ; aucun BIOS à InPort n'affiche de message de souris. Voir
+  [Souris PS/2 et InPort](#souris-ps2-et-inport) et le [G5](#carte-mère-du-g5--notice-schémas-et-notes-smt).
 
 ### Chronologie
 
