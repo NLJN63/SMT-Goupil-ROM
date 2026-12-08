@@ -1,4 +1,11 @@
-# SMT-Goupil — bibliothèque des ROM
+# SMT-Goupil : BIOS, ROM et documentation des ordinateurs Goupil
+
+ROM, BIOS, étiquettes de cavaliers, plans d'implantation et schémas des ordinateurs français
+**SMT-Goupil** : Goupil 2, Goupil 3, Goupil 4 (G4), G40, G5 (S86, 286, 386, SX), G50, G6, G60,
+G100, Golf (XT, 286, SX, 486), Club, ainsi que le G286E Normerel et le SFENA 5090.
+
+*BIOS and ROM dumps, jumper settings, board layouts and block diagrams of the French
+SMT-Goupil computers (Goupil 2 to G100, Golf series).*
 
 Images des EPROM des ordinateurs **SMT-Goupil** (BIOS, moniteurs, micrologiciels de cartes
 et d'accessoires), avec la description de chacune et les écrans qu'elles affichent.

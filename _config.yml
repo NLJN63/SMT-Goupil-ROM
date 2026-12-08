@@ -1,0 +1,11 @@
+title: "SMT-Goupil : BIOS, ROM et documentation des ordinateurs Goupil"
+description: "ROM, BIOS, étiquettes de cavaliers, plans d'implantation et schémas des ordinateurs français SMT-Goupil : Goupil 2, 3, G4, G40, G5, G50, G6, G60, G100, Golf, Club."
+lang: fr
+theme: jekyll-theme-minimal
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+  - jekyll-relative-links
+relative_links:
+  enabled: true
+  collections: false
