@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 560" font-family="Helvetica, Arial, sans-serif">
+<rect width="1160" height="560" fill="#fff"/>
+<text x="20" y="32" font-size="20" font-weight="bold">Goupil 2 : architecture</text>
+<text x="20" y="52" font-size="12" fill="#555">Cartes relevées sur les photos de msx.fab.free.fr, ROM et Goupil Revue. Pointillés : rôle déduit.</text>
+<line x1="20" y1="320" x2="1150" y2="320" stroke="#333" stroke-width="7"/>
+<line x1="206" y1="185" x2="206" y2="320" stroke="#333" stroke-width="2.5"/>
+<rect x="101" y="90" width="210" height="95" rx="7" fill="#f9d1d1" stroke="#e63232" stroke-width="2.5"/>
+<circle cx="117" cy="106" r="11" fill="#e63232"/><text x="117" y="110" font-size="12" font-weight="bold" fill="#fff" text-anchor="middle">1</text>
+<text x="135" y="111" font-size="14" font-weight="bold">Carte processeur</text>
+<text x="113" y="130" font-size="11.5" fill="#333">MC6808P, quartz 4 MHz (1 MHz)</text>
+<text x="113" y="145" font-size="11.5" fill="#333">VIA R6522P, 1 Ko de RAM</text>
+<text x="113" y="160" font-size="11.5" fill="#333">moniteur MON1/MON2 « 1.4 8/81 »</text>
+<line x1="580" y1="185" x2="580" y2="320" stroke="#333" stroke-width="2.5"/>
+<rect x="475" y="90" width="210" height="95" rx="7" fill="#fbdff0" stroke="#f06ebe" stroke-width="2.5"/>
+<circle cx="491" cy="106" r="11" fill="#f06ebe"/><text x="491" y="110" font-size="12" font-weight="bold" fill="#fff" text-anchor="middle">2</text>
+<text x="509" y="111" font-size="14" font-weight="bold">Mémoire</text>
+<text x="487" y="130" font-size="11.5" fill="#333">carte 64 Ko : 32 × DRAM 4116</text>
+<text x="487" y="145" font-size="11.5" fill="#333">MC3480P + MC3242AP</text>
+<text x="487" y="160" font-size="11.5" fill="#333">(16, 48 ou 64 Ko)</text>
+<line x1="953" y1="185" x2="953" y2="320" stroke="#333" stroke-width="2.5"/>
+<rect x="848" y="90" width="210" height="95" rx="7" fill="#e7cdcd" stroke="#961e1e" stroke-width="2.5"/>
+<circle cx="864" cy="106" r="11" fill="#961e1e"/><text x="864" y="110" font-size="12" font-weight="bold" fill="#fff" text-anchor="middle">3</text>
+<text x="882" y="111" font-size="14" font-weight="bold">Vidéo 24×80</text>
+<text x="860" y="130" font-size="11.5" fill="#333">MC6845P, 2 Ko de RAM</text>
+<text x="860" y="145" font-size="11.5" fill="#333">EPROM « 24.80 » (SMT-VIDEO)</text>
+<text x="860" y="160" font-size="11.5" fill="#333">ou carte 16×64</text>
+<line x1="160" y1="320" x2="160" y2="400" stroke="#333" stroke-width="2.5"/>
+<rect x="55" y="400" width="210" height="95" rx="7" fill="#fbf5c6" stroke="#f0d200" stroke-width="2.5"/>
+<circle cx="71" cy="416" r="11" fill="#f0d200"/><text x="71" y="420" font-size="12" font-weight="bold" fill="#fff" text-anchor="middle">4</text>
+<text x="89" y="421" font-size="14" font-weight="bold">Disquettes</text>
+<text x="67" y="440" font-size="11.5" fill="#333">FD1795B-02, DMA EF6844P</text>
+<text x="67" y="455" font-size="11.5" fill="#333">5" ou 8"</text>
+<line x1="440" y1="320" x2="440" y2="400" stroke="#333" stroke-width="2.5"/>
+<rect x="335" y="400" width="210" height="95" rx="7" fill="#c6e1d4" stroke="#00783c" stroke-width="2.5"/>
+<circle cx="351" cy="416" r="11" fill="#00783c"/><text x="351" y="420" font-size="12" font-weight="bold" fill="#fff" text-anchor="middle">5</text>
+<text x="369" y="421" font-size="14" font-weight="bold">Disque dur</text>
+<text x="347" y="440" font-size="11.5" fill="#333">Winchester 5" de 5 Mo</text>
+<text x="347" y="455" font-size="11.5" fill="#333">contrôleur WD1000</text>
+<line x1="720" y1="320" x2="720" y2="400" stroke="#333" stroke-width="2.5"/>
+<rect x="615" y="400" width="210" height="95" rx="7" fill="#ffe7c6" stroke="#ff9600" stroke-width="2.5" stroke-dasharray="7 4"/>
+<circle cx="631" cy="416" r="11" fill="#ff9600"/><text x="631" y="420" font-size="12" font-weight="bold" fill="#fff" text-anchor="middle">6</text>
+<text x="649" y="421" font-size="14" font-weight="bold">Clavier, son, K7</text>
+<text x="627" y="440" font-size="11.5" fill="#333">par le VIA 6522 *</text>
+<text x="627" y="455" font-size="11.5" fill="#333">coupleur acoustique</text>
+<line x1="1000" y1="320" x2="1000" y2="400" stroke="#333" stroke-width="2.5"/>
+<rect x="895" y="400" width="210" height="95" rx="7" fill="#d1e3ff" stroke="#3282ff" stroke-width="2.5"/>
+<circle cx="911" cy="416" r="11" fill="#3282ff"/><text x="911" y="420" font-size="12" font-weight="bold" fill="#fff" text-anchor="middle">7</text>
+<text x="929" y="421" font-size="14" font-weight="bold">Options</text>
+<text x="907" y="440" font-size="11.5" fill="#333">graphique 256×256 couleur,</text>
+<text x="907" y="455" font-size="11.5" fill="#333">IEEE, série, parallèle</text>
+<rect x="792" y="299" width="358" height="17" fill="#fff"/>
+<text x="1146" y="312" font-size="12" fill="#333" text-anchor="end">fond de panier du Goupil 2 (9 emplacements, 64 Ko)</text>
+<text x="20" y="540" font-size="11" fill="#555">* rôle ou circuit déduit, non relevé sur une carte.</text>
+</svg>

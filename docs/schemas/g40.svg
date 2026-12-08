@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 560" font-family="Helvetica, Arial, sans-serif">
+<rect width="1160" height="560" fill="#fff"/>
+<text x="20" y="32" font-size="20" font-weight="bold">Goupil G40 : architecture</text>
+<text x="20" y="52" font-size="12" fill="#555">Cartes relevées sur photos (msx.fab.free.fr), ROM et notes SMT. Pointillés : rôle déduit.</text>
+<line x1="20" y1="320" x2="1150" y2="320" stroke="#333" stroke-width="7"/>
+<line x1="132" y1="185" x2="132" y2="320" stroke="#333" stroke-width="2.5"/>
+<rect x="27" y="90" width="210" height="95" rx="7" fill="#f9d1d1" stroke="#e63232" stroke-width="2.5"/>
+<circle cx="43" cy="106" r="11" fill="#e63232"/><text x="43" y="110" font-size="12" font-weight="bold" fill="#fff" text-anchor="middle">1</text>
+<text x="61" y="111" font-size="14" font-weight="bold">Processeur</text>
+<text x="39" y="130" font-size="11.5" fill="#333">Intel 80286 à 8 MHz</text>
+<text x="39" y="145" font-size="11.5" fill="#333">(quartz 16 MHz, 82284/82288)</text>
+<text x="39" y="160" font-size="11.5" fill="#333">80287 : PAL C40.3FB (BIT 106)</text>
+<line x1="356" y1="185" x2="356" y2="320" stroke="#333" stroke-width="2.5"/>
+<rect x="251" y="90" width="210" height="95" rx="7" fill="#fbdff0" stroke="#f06ebe" stroke-width="2.5"/>
+<circle cx="267" cy="106" r="11" fill="#f06ebe"/><text x="267" y="110" font-size="12" font-weight="bold" fill="#fff" text-anchor="middle">2</text>
+<text x="285" y="111" font-size="14" font-weight="bold">BIOS</text>
+<text x="263" y="130" font-size="11.5" fill="#333">G4MON-286 V1R3, V2R5</text>
+<text x="263" y="145" font-size="11.5" fill="#333">2 × 27128 (2K / 5J)</text>
+<line x1="580" y1="185" x2="580" y2="320" stroke="#333" stroke-width="2.5"/>
+<rect x="475" y="90" width="210" height="95" rx="7" fill="#e7cdcd" stroke="#961e1e" stroke-width="2.5"/>
+<circle cx="491" cy="106" r="11" fill="#961e1e"/><text x="491" y="110" font-size="12" font-weight="bold" fill="#fff" text-anchor="middle">3</text>
+<text x="509" y="111" font-size="14" font-weight="bold">Mémoire</text>
+<text x="487" y="130" font-size="11.5" fill="#333">36 × M41256 : 1 Mo</text>
+<text x="487" y="145" font-size="11.5" fill="#333">+ supports vides : 2 Mo</text>
+<line x1="804" y1="185" x2="804" y2="320" stroke="#333" stroke-width="2.5"/>
+<rect x="699" y="90" width="210" height="95" rx="7" fill="#fbf5c6" stroke="#f0d200" stroke-width="2.5" stroke-dasharray="7 4"/>
+<circle cx="715" cy="106" r="11" fill="#f0d200"/><text x="715" y="110" font-size="12" font-weight="bold" fill="#fff" text-anchor="middle">4</text>
+<text x="733" y="111" font-size="14" font-weight="bold">Périphériques AT</text>
+<text x="711" y="130" font-size="11.5" fill="#333">DMA, interruptions, timer,</text>
+<text x="711" y="145" font-size="11.5" fill="#333">horloge CMOS *</text>
+<line x1="1028" y1="185" x2="1028" y2="320" stroke="#333" stroke-width="2.5"/>
+<rect x="923" y="90" width="210" height="95" rx="7" fill="#c6e1d4" stroke="#00783c" stroke-width="2.5" stroke-dasharray="7 4"/>
+<circle cx="939" cy="106" r="11" fill="#00783c"/><text x="939" y="110" font-size="12" font-weight="bold" fill="#fff" text-anchor="middle">5</text>
+<text x="957" y="111" font-size="14" font-weight="bold">Clavier</text>
+<text x="935" y="130" font-size="11.5" fill="#333">8042 en mode AT ;</text>
+<text x="935" y="145" font-size="11.5" fill="#333">clavier G4/G40 (8049)</text>
+<text x="935" y="160" font-size="11.5" fill="#333">à vérifier *</text>
+<line x1="300" y1="320" x2="300" y2="400" stroke="#333" stroke-width="2.5"/>
+<rect x="195" y="400" width="210" height="95" rx="7" fill="#ffe7c6" stroke="#ff9600" stroke-width="2.5"/>
+<circle cx="211" cy="416" r="11" fill="#ff9600"/><text x="211" y="420" font-size="12" font-weight="bold" fill="#fff" text-anchor="middle">6</text>
+<text x="229" y="421" font-size="14" font-weight="bold">Vidéo V40GA</text>
+<text x="207" y="440" font-size="11.5" fill="#333">SMT 70265, circuit CRTVGA,</text>
+<text x="207" y="455" font-size="11.5" fill="#333">6845, 32 Ko ; ou EGA Paradise</text>
+<line x1="860" y1="320" x2="860" y2="400" stroke="#333" stroke-width="2.5"/>
+<rect x="755" y="400" width="210" height="95" rx="7" fill="#d1e3ff" stroke="#3282ff" stroke-width="2.5"/>
+<circle cx="771" cy="416" r="11" fill="#3282ff"/><text x="771" y="420" font-size="12" font-weight="bold" fill="#fff" text-anchor="middle">7</text>
+<text x="789" y="421" font-size="14" font-weight="bold">Xebec AT</text>
+<text x="767" y="440" font-size="11.5" fill="#333">Z80A, EPROM 104138G</text>
+<text x="767" y="455" font-size="11.5" fill="#333">disque : interface WD1003</text>
+<text x="767" y="470" font-size="11.5" fill="#333">disquettes : NEC D765AC</text>
+<rect x="778" y="299" width="372" height="17" fill="#fff"/>
+<text x="1146" y="312" font-size="12" fill="#333" text-anchor="end">bus AT 16 bits (6 emplacements 16 bits, 2 de 8 bits)</text>
+<text x="20" y="540" font-size="11" fill="#555">* rôle ou circuit déduit, non relevé sur une carte.</text>
+</svg>

@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 560" font-family="Helvetica, Arial, sans-serif">
+<rect width="1160" height="560" fill="#fff"/>
+<text x="20" y="32" font-size="20" font-weight="bold">Goupil 3 : architecture</text>
+<text x="20" y="52" font-size="12" fill="#555">Cartes relevées sur les photos de msx.fab.free.fr, ROM et documentation SMT. Pointillés : rôle déduit.</text>
+<line x1="20" y1="320" x2="1150" y2="320" stroke="#333" stroke-width="7"/>
+<line x1="160" y1="185" x2="160" y2="320" stroke="#333" stroke-width="2.5"/>
+<rect x="55" y="90" width="210" height="95" rx="7" fill="#f9d1d1" stroke="#e63232" stroke-width="2.5"/>
+<circle cx="71" cy="106" r="11" fill="#e63232"/><text x="71" y="110" font-size="12" font-weight="bold" fill="#fff" text-anchor="middle">1</text>
+<text x="89" y="111" font-size="14" font-weight="bold">Carte 6809 (2 MHz)</text>
+<text x="67" y="130" font-size="11.5" fill="#333">EF68B09P, 64 Ko (4164)</text>
+<text x="67" y="145" font-size="11.5" fill="#333">G3MON-6809 V2R0 (UC09-2)</text>
+<text x="67" y="160" font-size="11.5" fill="#333">2 ACIA EF6850P</text>
+<line x1="440" y1="185" x2="440" y2="320" stroke="#333" stroke-width="2.5"/>
+<rect x="335" y="90" width="210" height="95" rx="7" fill="#fbdff0" stroke="#f06ebe" stroke-width="2.5"/>
+<circle cx="351" cy="106" r="11" fill="#f06ebe"/><text x="351" y="110" font-size="12" font-weight="bold" fill="#fff" text-anchor="middle">2</text>
+<text x="369" y="111" font-size="14" font-weight="bold">Carte Z80</text>
+<text x="347" y="130" font-size="11.5" fill="#333">moniteur Z80 V2.8</text>
+<line x1="720" y1="185" x2="720" y2="320" stroke="#333" stroke-width="2.5"/>
+<rect x="615" y="90" width="210" height="95" rx="7" fill="#e7cdcd" stroke="#961e1e" stroke-width="2.5"/>
+<circle cx="631" cy="106" r="11" fill="#961e1e"/><text x="631" y="110" font-size="12" font-weight="bold" fill="#fff" text-anchor="middle">3</text>
+<text x="649" y="111" font-size="14" font-weight="bold">Carte 8088</text>
+<text x="627" y="130" font-size="11.5" fill="#333">PROM UC88, sans RAM</text>
+<text x="627" y="145" font-size="11.5" fill="#333">G3MON-8088 V1R2 sur la</text>
+<text x="627" y="160" font-size="11.5" fill="#333">carte RAM/PROM</text>
+<line x1="1000" y1="185" x2="1000" y2="320" stroke="#333" stroke-width="2.5"/>
+<rect x="895" y="90" width="210" height="95" rx="7" fill="#fbf5c6" stroke="#f0d200" stroke-width="2.5"/>
+<circle cx="911" cy="106" r="11" fill="#f0d200"/><text x="911" y="110" font-size="12" font-weight="bold" fill="#fff" text-anchor="middle">4</text>
+<text x="929" y="111" font-size="14" font-weight="bold">Mémoire</text>
+<text x="907" y="130" font-size="11.5" fill="#333">carte 256 Ko (obligatoire</text>
+<text x="907" y="145" font-size="11.5" fill="#333">avec la carte 8088)</text>
+<line x1="160" y1="320" x2="160" y2="400" stroke="#333" stroke-width="2.5"/>
+<rect x="55" y="400" width="210" height="95" rx="7" fill="#c6e1d4" stroke="#00783c" stroke-width="2.5"/>
+<circle cx="71" cy="416" r="11" fill="#00783c"/><text x="71" y="420" font-size="12" font-weight="bold" fill="#fff" text-anchor="middle">5</text>
+<text x="89" y="421" font-size="14" font-weight="bold">Visu VISU-1</text>
+<text x="67" y="440" font-size="11.5" fill="#333">HD46505SP (6845), VIA 6522</text>
+<text x="67" y="455" font-size="11.5" fill="#333">3 × 6116, EPROM VISU-1 1D-B</text>
+<text x="67" y="470" font-size="11.5" fill="#333">graphique 640×400</text>
+<line x1="440" y1="320" x2="440" y2="400" stroke="#333" stroke-width="2.5"/>
+<rect x="335" y="400" width="210" height="95" rx="7" fill="#ffe7c6" stroke="#ff9600" stroke-width="2.5"/>
+<circle cx="351" cy="416" r="11" fill="#ff9600"/><text x="351" y="420" font-size="12" font-weight="bold" fill="#fff" text-anchor="middle">6</text>
+<text x="369" y="421" font-size="14" font-weight="bold">Disquettes 5"</text>
+<text x="347" y="440" font-size="11.5" fill="#333">carte SMT 47 60265</text>
+<text x="347" y="455" font-size="11.5" fill="#333">Fujitsu MB8876A (WD1791)</text>
+<text x="347" y="470" font-size="11.5" fill="#333">PROM « DMA »</text>
+<line x1="720" y1="320" x2="720" y2="400" stroke="#333" stroke-width="2.5"/>
+<rect x="615" y="400" width="210" height="95" rx="7" fill="#d1e3ff" stroke="#3282ff" stroke-width="2.5"/>
+<circle cx="631" cy="416" r="11" fill="#3282ff"/><text x="631" y="420" font-size="12" font-weight="bold" fill="#fff" text-anchor="middle">7</text>
+<text x="649" y="421" font-size="14" font-weight="bold">Clavier, console</text>
+<text x="627" y="440" font-size="11.5" fill="#333">ACIA ; un Minitel peut</text>
+<text x="627" y="455" font-size="11.5" fill="#333">servir de clavier-écran</text>
+<line x1="1000" y1="320" x2="1000" y2="400" stroke="#333" stroke-width="2.5"/>
+<rect x="895" y="400" width="210" height="95" rx="7" fill="#ead6ff" stroke="#a046ff" stroke-width="2.5"/>
+<circle cx="911" cy="416" r="11" fill="#a046ff"/><text x="911" y="420" font-size="12" font-weight="bold" fill="#fff" text-anchor="middle">8</text>
+<text x="929" y="421" font-size="14" font-weight="bold">Vidéotex (extension E/S)</text>
+<text x="907" y="440" font-size="11.5" fill="#333">carte SMT 47 60 079</text>
+<text x="907" y="455" font-size="11.5" fill="#333">EF9340 + EF9341, 3 Ko</text>
+<text x="907" y="470" font-size="11.5" fill="#333">EPROM VDTX-1 2C-B</text>
+<rect x="841" y="299" width="309" height="17" fill="#fff"/>
+<text x="1146" y="312" font-size="12" fill="#333" text-anchor="end">bus G64 (1 Mo adressable par pages de 4 Ko)</text>
+<text x="20" y="540" font-size="11" fill="#555">* rôle ou circuit déduit, non relevé sur une carte.</text>
+</svg>

@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 560" font-family="Helvetica, Arial, sans-serif">
+<rect width="1160" height="560" fill="#fff"/>
+<text x="20" y="32" font-size="20" font-weight="bold">Goupil G50 : architecture</text>
+<text x="20" y="52" font-size="12" fill="#555">Carte relevée sur photos (msx.fab.free.fr), ROM. Pointillés : rôle déduit.</text>
+<line x1="20" y1="320" x2="1150" y2="320" stroke="#333" stroke-width="7"/>
+<line x1="132" y1="185" x2="132" y2="320" stroke="#333" stroke-width="2.5"/>
+<rect x="27" y="90" width="210" height="95" rx="7" fill="#f9d1d1" stroke="#e63232" stroke-width="2.5"/>
+<circle cx="43" cy="106" r="11" fill="#e63232"/><text x="43" y="110" font-size="12" font-weight="bold" fill="#fff" text-anchor="middle">1</text>
+<text x="61" y="111" font-size="14" font-weight="bold">Processeur</text>
+<text x="39" y="130" font-size="11.5" fill="#333">Intel 80386DX-25</text>
+<text x="39" y="145" font-size="11.5" fill="#333">50 MHz / 2 ; support 387</text>
+<line x1="356" y1="185" x2="356" y2="320" stroke="#333" stroke-width="2.5"/>
+<rect x="251" y="90" width="210" height="95" rx="7" fill="#fbdff0" stroke="#f06ebe" stroke-width="2.5"/>
+<circle cx="267" cy="106" r="11" fill="#f06ebe"/><text x="267" y="110" font-size="12" font-weight="bold" fill="#fff" text-anchor="middle">2</text>
+<text x="285" y="111" font-size="14" font-weight="bold">Antémémoire</text>
+<text x="263" y="130" font-size="11.5" fill="#333">Intel 82385-25</text>
+<text x="263" y="145" font-size="11.5" fill="#333">16 × VT20C78 (SRAM) *</text>
+<line x1="580" y1="185" x2="580" y2="320" stroke="#333" stroke-width="2.5"/>
+<rect x="475" y="90" width="210" height="95" rx="7" fill="#e7cdcd" stroke="#961e1e" stroke-width="2.5"/>
+<circle cx="491" cy="106" r="11" fill="#961e1e"/><text x="491" y="110" font-size="12" font-weight="bold" fill="#fff" text-anchor="middle">3</text>
+<text x="509" y="111" font-size="14" font-weight="bold">Chips CS8230</text>
+<text x="487" y="130" font-size="11.5" fill="#333">82C301 (bus), 82C302 (mém.)</text>
+<text x="487" y="145" font-size="11.5" fill="#333">2 × 82A303, 2 × 82B305</text>
+<line x1="804" y1="185" x2="804" y2="320" stroke="#333" stroke-width="2.5"/>
+<rect x="699" y="90" width="210" height="95" rx="7" fill="#fbf5c6" stroke="#f0d200" stroke-width="2.5"/>
+<circle cx="715" cy="106" r="11" fill="#f0d200"/><text x="715" y="110" font-size="12" font-weight="bold" fill="#fff" text-anchor="middle">4</text>
+<text x="733" y="111" font-size="14" font-weight="bold">BIOS</text>
+<text x="711" y="130" font-size="11.5" fill="#333">G50MON-386 V1R5 à V3R7</text>
+<text x="711" y="145" font-size="11.5" fill="#333">paire 27C256 (12P / 12N)</text>
+<line x1="1028" y1="185" x2="1028" y2="320" stroke="#333" stroke-width="2.5"/>
+<rect x="923" y="90" width="210" height="95" rx="7" fill="#c6e1d4" stroke="#00783c" stroke-width="2.5"/>
+<circle cx="939" cy="106" r="11" fill="#00783c"/><text x="939" y="110" font-size="12" font-weight="bold" fill="#fff" text-anchor="middle">5</text>
+<text x="957" y="111" font-size="14" font-weight="bold">Périphériques AT</text>
+<text x="935" y="130" font-size="11.5" fill="#333">Siemens 82C206 : DMA,</text>
+<text x="935" y="145" font-size="11.5" fill="#333">interruptions, timer, CMOS</text>
+<line x1="160" y1="320" x2="160" y2="400" stroke="#333" stroke-width="2.5"/>
+<rect x="55" y="400" width="210" height="95" rx="7" fill="#ffe7c6" stroke="#ff9600" stroke-width="2.5"/>
+<circle cx="71" cy="416" r="11" fill="#ff9600"/><text x="71" y="420" font-size="12" font-weight="bold" fill="#fff" text-anchor="middle">6</text>
+<text x="89" y="421" font-size="14" font-weight="bold">Mémoire</text>
+<text x="67" y="440" font-size="11.5" fill="#333">cartes enfichées (P7)</text>
+<line x1="440" y1="320" x2="440" y2="400" stroke="#333" stroke-width="2.5"/>
+<rect x="335" y="400" width="210" height="95" rx="7" fill="#d1e3ff" stroke="#3282ff" stroke-width="2.5"/>
+<circle cx="351" cy="416" r="11" fill="#3282ff"/><text x="351" y="420" font-size="12" font-weight="bold" fill="#fff" text-anchor="middle">7</text>
+<text x="369" y="421" font-size="14" font-weight="bold">Vidéo</text>
+<text x="347" y="440" font-size="11.5" fill="#333">EGA (V1)</text>
+<text x="347" y="455" font-size="11.5" fill="#333">VGA Paradise (V2, V3)</text>
+<line x1="720" y1="320" x2="720" y2="400" stroke="#333" stroke-width="2.5"/>
+<rect x="615" y="400" width="210" height="95" rx="7" fill="#ead6ff" stroke="#a046ff" stroke-width="2.5"/>
+<circle cx="631" cy="416" r="11" fill="#a046ff"/><text x="631" y="420" font-size="12" font-weight="bold" fill="#fff" text-anchor="middle">8</text>
+<text x="649" y="421" font-size="14" font-weight="bold">Disquettes</text>
+<text x="627" y="440" font-size="11.5" fill="#333">WD37C65B</text>
+<line x1="1000" y1="320" x2="1000" y2="400" stroke="#333" stroke-width="2.5"/>
+<rect x="895" y="400" width="210" height="95" rx="7" fill="#f2eadf" stroke="#c8a06e" stroke-width="2.5"/>
+<circle cx="911" cy="416" r="11" fill="#c8a06e"/><text x="911" y="420" font-size="12" font-weight="bold" fill="#fff" text-anchor="middle">9</text>
+<text x="929" y="421" font-size="14" font-weight="bold">Disques</text>
+<text x="907" y="440" font-size="11.5" fill="#333">contrôleur AT ; variante</text>
+<text x="907" y="455" font-size="11.5" fill="#333">V2R7 pour 500 Mo</text>
+<rect x="925" y="299" width="225" height="17" fill="#fff"/>
+<text x="1146" y="312" font-size="12" fill="#333" text-anchor="end">bus AT 16 bits (8 emplacements)</text>
+<text x="20" y="540" font-size="11" fill="#555">* rôle ou circuit déduit, non relevé sur une carte.</text>
+</svg>

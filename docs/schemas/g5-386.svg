@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 560" font-family="Helvetica, Arial, sans-serif">
+<rect width="1160" height="560" fill="#fff"/>
+<text x="20" y="32" font-size="20" font-weight="bold">Goupil G5 386 et 386 DX : architecture</text>
+<text x="20" y="52" font-size="12" fill="#555">Schéma de principe, d'après les ROM (carte mère du G5, pas de relevé). Pointillés : rôle déduit.</text>
+<line x1="20" y1="320" x2="1150" y2="320" stroke="#333" stroke-width="7"/>
+<line x1="160" y1="185" x2="160" y2="320" stroke="#333" stroke-width="2.5"/>
+<rect x="55" y="90" width="210" height="95" rx="7" fill="#f9d1d1" stroke="#e63232" stroke-width="2.5"/>
+<circle cx="71" cy="106" r="11" fill="#e63232"/><text x="71" y="110" font-size="12" font-weight="bold" fill="#fff" text-anchor="middle">1</text>
+<text x="89" y="111" font-size="14" font-weight="bold">Processeur</text>
+<text x="67" y="130" font-size="11.5" fill="#333">80386, 16 à 20 MHz</text>
+<text x="67" y="145" font-size="11.5" fill="#333">386 DX : 20 à 25 MHz</text>
+<line x1="440" y1="185" x2="440" y2="320" stroke="#333" stroke-width="2.5"/>
+<rect x="335" y="90" width="210" height="95" rx="7" fill="#fbdff0" stroke="#f06ebe" stroke-width="2.5"/>
+<circle cx="351" cy="106" r="11" fill="#f06ebe"/><text x="351" y="110" font-size="12" font-weight="bold" fill="#fff" text-anchor="middle">2</text>
+<text x="369" y="111" font-size="14" font-weight="bold">BIOS</text>
+<text x="347" y="130" font-size="11.5" fill="#333">G5MON-386 V1R4, V1R7, V2R6</text>
+<text x="347" y="145" font-size="11.5" fill="#333">386 DX : V1R7 (+ PVGA V4)</text>
+<text x="347" y="160" font-size="11.5" fill="#333">paire 27C256</text>
+<line x1="720" y1="185" x2="720" y2="320" stroke="#333" stroke-width="2.5"/>
+<rect x="615" y="90" width="210" height="95" rx="7" fill="#e7cdcd" stroke="#961e1e" stroke-width="2.5" stroke-dasharray="7 4"/>
+<circle cx="631" cy="106" r="11" fill="#961e1e"/><text x="631" y="110" font-size="12" font-weight="bold" fill="#fff" text-anchor="middle">3</text>
+<text x="649" y="111" font-size="14" font-weight="bold">Mémoire</text>
+<text x="627" y="130" font-size="11.5" fill="#333">cartes mémoire du G5 *</text>
+<line x1="1000" y1="185" x2="1000" y2="320" stroke="#333" stroke-width="2.5"/>
+<rect x="895" y="90" width="210" height="95" rx="7" fill="#fbf5c6" stroke="#f0d200" stroke-width="2.5" stroke-dasharray="7 4"/>
+<circle cx="911" cy="106" r="11" fill="#f0d200"/><text x="911" y="110" font-size="12" font-weight="bold" fill="#fff" text-anchor="middle">4</text>
+<text x="929" y="111" font-size="14" font-weight="bold">Périphériques AT</text>
+<text x="907" y="130" font-size="11.5" fill="#333">8042, DMA, interruptions,</text>
+<text x="907" y="145" font-size="11.5" fill="#333">timer, horloge CMOS *</text>
+<line x1="300" y1="320" x2="300" y2="400" stroke="#333" stroke-width="2.5"/>
+<rect x="195" y="400" width="210" height="95" rx="7" fill="#c6e1d4" stroke="#00783c" stroke-width="2.5"/>
+<circle cx="211" cy="416" r="11" fill="#00783c"/><text x="211" y="420" font-size="12" font-weight="bold" fill="#fff" text-anchor="middle">5</text>
+<text x="229" y="421" font-size="14" font-weight="bold">Vidéo</text>
+<text x="207" y="440" font-size="11.5" fill="#333">EGA (V1)</text>
+<text x="207" y="455" font-size="11.5" fill="#333">VGA Paradise (V2, 386 DX)</text>
+<line x1="860" y1="320" x2="860" y2="400" stroke="#333" stroke-width="2.5"/>
+<rect x="755" y="400" width="210" height="95" rx="7" fill="#ffe7c6" stroke="#ff9600" stroke-width="2.5" stroke-dasharray="7 4"/>
+<circle cx="771" cy="416" r="11" fill="#ff9600"/><text x="771" y="420" font-size="12" font-weight="bold" fill="#fff" text-anchor="middle">6</text>
+<text x="789" y="421" font-size="14" font-weight="bold">Disquettes, disque</text>
+<text x="767" y="440" font-size="11.5" fill="#333">contrôleur AT *</text>
+<rect x="911" y="299" width="239" height="17" fill="#fff"/>
+<text x="1146" y="312" font-size="12" fill="#333" text-anchor="end">bus AT 16 bits (carte mère du G5)</text>
+<text x="20" y="540" font-size="11" fill="#555">* rôle ou circuit déduit, non relevé sur une carte.</text>
+</svg>

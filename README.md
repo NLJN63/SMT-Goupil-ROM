@@ -11,6 +11,9 @@ Version PROM / Désignation / Type d'EPROM / C.R.C / Code article »), reproduit
 Les écrans de démarrage (POST) et de configuration (setup) de chaque ROM sont réunis dans
 [captures/](captures/README.md).
 
+Les étiquettes SMT des cartes CPU (cavaliers et implantation), les photos de la carte du
+Golf 486 et un schéma fonctionnel par machine sont dans [docs/](#documentation-des-cartes--docs).
+
 Ce qui relie les BIOS entre eux (dates de livraison, BIOS quasi identiques, dates des ROM
 vidéo, étiquettes `FFE8`, chronologie, sources SMT consultées) est réuni
 [avant le catalogue](#ce-qui-relie-les-bios-entre-eux) ; le reste est rangé avec chaque
@@ -688,6 +691,8 @@ Le Golf 486 a sa propre carte mère, spécifique au Golf : ce n'est pas une cart
 Le dossier `bios/Golf/486/` contient une version **modifiée** de ce BIOS, faite pour un Golf 486
 dont la pile de l'horloge (DS1287) est épuisée. Ce n'est pas une ROM SMT-Goupil d'origine.
 
+Photos de la carte mère et plan d'implantation reconstitué : [docs/](#carte-mère-du-golf-486--docsphotosgolf-486-carte).
+
 | Fichier | EPROM | C.R.C | Description |
 |---|---|---|---|
 | `ISA32-B_R2-batHS-autoconf-logo.BIN` | 27C512 | A400 | `ISA32-B R2` modifié, MD5 `c6c10472858473b0afd88c76c02f352d`. **Pile HS** : le BIOS n'efface plus la configuration quand la pile est morte. **Auto-configuration** : à chaque démarrage à froid, l'horloge et la configuration (A: 1,44 Mo, disque type 39, 640 + 15 360 Ko, français) sont réécrites, et la machine démarre seule. **Logo Goupil** en haut à droite pendant le démarrage ([capture](captures/Golf/486/ISA32-B_R2-batHS-autoconf-logo_demarrage.png)), au choix dans une nouvelle ligne du setup « Logo au démarrage » ; le logo par défaut revient après chaque coupure de courant. Le BIOS vidéo n'est pas modifié. Validée sur un Golf 486 réel le 17 novembre 2026. |
@@ -755,9 +760,64 @@ NetBIOS). La couche physique n'est décrite dans aucun des documents.
 
 ---
 
+## Documentation des cartes — `docs/`
+
+### Étiquettes SMT des cartes CPU — `docs/etiquettes/`
+
+Étiquettes collées dans le capot des machines : tableau de configuration des cavaliers et plan
+d'implantation de la carte CPU. Chacune est redessinée en PDF vectoriel, centrée sur une
+feuille A4 : à imprimer en **taille réelle (100 %)**. Les photos et scans d'origine sont dans le
+sous-dossier `originaux/` de chaque machine.
+
+| Machine | Étiquette | Réf. SMT | Format | Dossier |
+|---|---|---|---|---|
+| Golf 286 | Cavaliers, « Conf N° 12 Rev F » | 47207132C | 205 × 103 mm | [`Golf-286/`](docs/etiquettes/Golf-286/) |
+| Golf 286 | Implantation (brouillon : E10, J0B, J1B et J1A non lus) | 47207134B | 137 × 90 mm | idem |
+| Golf 386SX | Cavaliers | 47207159A | 205 × 103 mm, mesuré | [`Golf-SX/`](docs/etiquettes/Golf-SX/) |
+| Golf 386SX | Implantation | 47207160A | 137 × 90 mm, mesuré | idem |
+| Golf 486 | Implantation reconstituée d'après les photos de la carte (aucune étiquette retrouvée) | PCB 44708074-1 | 137 × 90 mm | [`Golf-486/`](docs/etiquettes/Golf-486/) |
+| G5 286 VGA | Cavaliers | 47207142A | 200 × 131,5 mm, non mesuré | [`G5-286/`](docs/etiquettes/G5-286/) |
+| G5 286 VGA | Implantation | 47207143A | 95,6 × 95,4 mm, non mesuré | idem |
+| G5 S86 | Cavaliers, d'après un scan | non visible | 200 × 115,7 mm, non mesuré | [`G5-S86/`](docs/etiquettes/G5-S86/) |
+| G5 S86 | Implantation, d'après un scan | non visible | 95,6 × 98,6 mm, non mesuré | idem |
+| G6 SX 20 MHz AC | Cavaliers, « CONF. N° 36 rev. 2 » | 47207199A | 200 × 132,2 mm, non mesuré | [`G6-SX/`](docs/etiquettes/G6-SX/) |
+| G6 SX 20 MHz AC | Implantation | 47207198A | 200 × 132,3 mm, non mesuré | idem |
+
+Les PDF reproduisent l'étiquette telle qu'elle est imprimée, fautes d'orthographe comprises.
+Trois étiquettes Golf existent en deux versions : la version corrigée, sous le nom normal, et
+la reproduction exacte, avec le suffixe `-copie-fidele`.
+
+- **Cavaliers Golf 286** : corrigés d'après le BIT n° 202 (« Configuration UC Golf 286 », 8/3/1990).
+- **Implantation Golf 286** : repère E23 ajouté sous E31 et E32, d'après le même BIT.
+- **Cavaliers Golf 386SX** : « 1 s. » devient « 1 µs. », de même pour les autres durées
+  (le texte anglais de l'étiquette porte « us »).
+
+### Carte mère du Golf 486 — `docs/photos/Golf-486-carte/`
+
+Photos de la carte mère d'un Golf 486 (circuit imprimé **44708074-1**), modèle pour lequel
+aucune documentation SMT n'a été retrouvée : vues d'ensemble, côté soudures, référence du
+circuit imprimé et gros plans du contrôleur clavier/souris `KBMSC` (23B), de 20A et IC33, du
+contrôleur vidéo IC11 et des cavaliers. Elles ont servi à reconstituer le
+[plan d'implantation](docs/etiquettes/Golf-486/implantation-cpu-golf-486-44708074-1.pdf).
+
+### Schémas fonctionnels — `docs/schemas/`
+
+Un schéma par machine : processeur, mémoire, bus, contrôleurs et circuits SMT.
+
+- Établis d'après un relevé de carte (PNG) : [Goupil 4](docs/schemas/g4.png),
+  [G5 286](docs/schemas/g5-286.png), [Club](docs/schemas/club.png), [G5 SX](docs/schemas/g5-sx.png),
+  [Golf SX](docs/schemas/golf-sx.png), [Golf 486](docs/schemas/golf-486.png), [G6](docs/schemas/g6.png).
+- Schémas de principe, d'après les ROM et la documentation (SVG) : [Goupil 2](docs/schemas/g2.svg),
+  [Goupil 3](docs/schemas/g3.svg), [G40](docs/schemas/g40.svg), [G5 S86](docs/schemas/g5-s86.svg),
+  [G5 386](docs/schemas/g5-386.svg), [G50](docs/schemas/g50.svg), [G60](docs/schemas/g60.svg),
+  [G100](docs/schemas/g100.svg), [Golf XT](docs/schemas/golf-xt.svg),
+  [Golf 286](docs/schemas/golf-286.svg), [G286E](docs/schemas/g286e.svg),
+  [SFENA 5090](docs/schemas/sfena-5090.svg).
+
 ## Licence et contenu tiers
 
 Les images de PROM contiennent des micrologiciels de SMT-Goupil, ATON Systèmes,
 Normerel, Paradise Systems, Xebec et SFENA, dont les droits ne sont pas détenus ici. Elles
 sont conservées à des fins de préservation et de réparation de machines possédées. Les
-descriptions et les captures d'écran de ce dépôt sont originales.
+descriptions, les captures d'écran, les photos et les schémas de ce dépôt sont originaux. Les
+étiquettes de `docs/etiquettes/` sont des documents SMT-Goupil redessinés.
